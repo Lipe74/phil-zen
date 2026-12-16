@@ -24,15 +24,17 @@ assets/img/             Logos, favicon, image de partage
 favicon.ico             Icône des onglets (Chrome…)
 manifest.webmanifest    Installation sur Android (PWA)
 sw.js                   Service worker (installation + hors ligne)
-.htaccess               HTTPS, cache, compression, page 404 (Apache / OVH)
+.htaccess               (Apache/OVH uniquement) HTTPS, cache, compression, page 404 (Apache / OVH)
 robots.txt, sitemap.xml Référencement
+CNAME                   Domaine personnalisé GitHub Pages
 ```
 
-## Mise en ligne (OVH)
+## Mise en ligne (GitHub Pages)
 
-Copier tout le contenu du dossier (y compris `.htaccess`) dans le dossier `www/`
-de l'hébergement OVH, par FTP (FileZilla) ou via le gestionnaire de fichiers OVH.
-Vérifier que le certificat SSL est actif dans l'espace client OVH.
+Le site est publié par GitHub Pages depuis le dépôt GitHub, sur le domaine
+www.phil-zen.be (fichier `CNAME`, DNS gérés chez OVH). Il suffit de pousser les
+fichiers sur la branche publiée. Le fichier `.htaccess` n'est utilisé que si le
+site est un jour hébergé sur un serveur Apache (OVH) ; GitHub Pages l'ignore.
 
 ## Application Android
 

@@ -2,7 +2,7 @@
    Changer VERSION à chaque mise en ligne pour rafraîchir le cache. */
 "use strict";
 
-var VERSION = "phil-zen-v5";
+var VERSION = "phil-zen-v6";
 var FICHIERS = [
   "/",
   "/index.html",
